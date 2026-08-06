@@ -153,7 +153,7 @@ document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('.skill-bar i').forEach(wireBar);
 
   /* ---------- marquee content ---------- */
-  const techs = ['Flutter','Dart','Firebase','Hive DB','Python','Java','Bloc','Provider','Git','GitHub','REST APIs','C','UI Design'];
+  const techs = ['Flutter','Dart','Firebase','Hive DB','Python','Java','Bloc','Provider','Git','GitHub','REST APIs','C'];
   const track = document.getElementById('marqueeTrack');
   const build = () => techs.map(t=>`<span><i></i>${t}</span>`).join('');
   track.innerHTML = build() + build();
@@ -163,7 +163,7 @@ document.addEventListener('DOMContentLoaded', () => {
     {n:'Flutter',w:92,ic:'FL'},{n:'Dart',w:90,ic:'DT'},{n:'Firebase',w:85,ic:'FB'},
     {n:'Hive Database',w:82,ic:'HV'},{n:'Bloc',w:86,ic:'BL'},{n:'Provider',w:84,ic:'PR'},
     {n:'REST APIs',w:88,ic:'API'},{n:'Python',w:78,ic:'PY'},{n:'Java',w:74,ic:'JV'},
-    {n:'C',w:68,ic:'C'},{n:'Git & GitHub',w:86,ic:'GIT'},{n:'UI Design',w:80,ic:'UI'},
+    {n:'C',w:68,ic:'C'},{n:'Git & GitHub',w:86,ic:'GIT'},
     {n:'Mobile App Dev',w:90,ic:'APP'}
   ];
   const grid = document.getElementById('skillsGrid');

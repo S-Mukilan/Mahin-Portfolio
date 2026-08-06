@@ -210,6 +210,35 @@ section{position:relative;}
 @keyframes pulse{0%{transform:scale(.6);opacity:.9;}100%{transform:scale(2.4);opacity:0;}}
 .hero-avail span{font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);}
 
+/* ---------- global responsive helpers ---------- */
+img, picture, video, svg{
+  max-width:100%;
+  height:auto;
+  display:block;
+}
+body, p, li, h1, h2, h3, h4, h5, h6{
+  overflow-wrap:break-word;
+  word-break:break-word;
+}
+
+/* Make hero text scale smoothly without overflow */
+.hero h1{font-size:clamp(34px,6.5vw,84px);line-height:1.02;margin:0 0 12px;}
+.hero-copy{font-size:clamp(15px,2.2vw,18px);max-width:800px;}
+
+/* Buttons/cards scale */
+.btn{white-space:normal;}
+.proj-card{word-break:break-word;}
+
+/* Improve touch targets on mobile */
+button, .btn, .social-ic{min-height:44px;min-width:44px;padding:10px;}
+
+/* Avoid fixed-width layouts where possible */
+.wrap{max-width:1320px;margin:0 auto;padding:0 20px;}
+
+/* Smooth scrolling performance hint */
+.reveal{will-change:opacity,transform;}
+
+
 .hero h1{
   font-family:var(--font-display);font-weight:700;text-transform:uppercase;
   font-size:clamp(46px,8vw,108px);line-height:.98;letter-spacing:-.02em;
@@ -299,7 +328,7 @@ section{position:relative;}
 @keyframes scrolldown{0%{top:-100%;}50%{top:0%;}100%{top:100%;}}
 
 /* ---------- marquee ---------- */
-.marquee-strip{background:var(--ink);padding:22px 0;overflow:hidden;transform:rotate(-1.1deg);margin:0 -40px;}
+.marquee-strip{background:var(--ink);padding:22px 0;overflow:hidden;margin:0 -40px;}
 .marquee-track{display:flex;gap:56px;width:max-content;animation:marquee 26s linear infinite;}
 @keyframes marquee{from{transform:translateX(0);}to{transform:translateX(-50%);}}
 .marquee-track span{
@@ -317,18 +346,27 @@ section{position:relative;}
   box-shadow:0 40px 80px -34px rgba(10,10,10,.4);
 }
 .editor-bar{display:flex;align-items:center;gap:8px;padding:14px 18px;border-bottom:1px solid rgba(255,255,255,.08);}
-.editor-bar i{width:10px;height:10px;border-radius:50%;background:#4a4a4d;}
+.editor-bar i{width:10px;height:10px;border-radius:50%;background:var(--line-soft);}
 .editor-bar span{font-family:var(--font-mono);font-size:11px;color:var(--grey-light);margin-left:10px;}
-.editor-body{padding:22px 22px 26px;font-family:var(--font-mono);font-size:12.5px;line-height:2;color:#C9C9CC;}
-.editor-body .ln{color:#55555A;display:inline-block;width:20px;}
+.editor-body{padding:22px 22px 26px;font-family:var(--font-mono);font-size:12.5px;line-height:2;color:var(--grey-light);}
+.editor-body .ln{color:var(--grey);display:inline-block;width:20px;}
 .editor-body .k{color:#7DD3FC;}.editor-body .c{color:#86EFAC;}.editor-body .s{color:#FDBA74;}.editor-body .o{color:var(--orange);}
 .about-badge{
   position:absolute;bottom:-26px;left:26px;background:var(--white);border:1px solid var(--line);
   border-radius:18px;padding:18px 22px;box-shadow:0 26px 50px -22px rgba(10,10,10,.25);
   display:flex;gap:16px;align-items:center;
+  color:var(--ink);
 }
 .about-badge .txt div:first-child{font-family:var(--font-display);font-weight:700;font-size:15px;}
 .about-badge .txt div:last-child{font-family:var(--font-mono);font-size:10.5px;color:var(--grey);margin-top:2px;}
+
+body[data-theme="dark"] .about-badge{
+  background:var(--dark-card);
+  border-color:rgba(255,255,255,.08);
+  box-shadow:0 26px 50px -22px rgba(0,0,0,.5);
+  color:var(--paper);
+}
+body[data-theme="dark"] .about-badge .txt div:last-child{color:var(--grey-light);}
 .grad-ring{width:44px;height:44px;border-radius:50%;background:conic-gradient(var(--orange) 78%, var(--line) 0);display:flex;align-items:center;justify-content:center;}
 .grad-ring i{width:34px;height:34px;border-radius:50%;background:var(--white);display:flex;align-items:center;justify-content:center;font-family:var(--font-mono);font-size:10px;font-weight:600;}
 
@@ -461,19 +499,41 @@ section{position:relative;}
 .contact .wrap{position:relative;z-index:2;}
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;}
 .contact .section-title{color:var(--paper);}
-.contact .section-title .dim{color:#57565C;}
-.contact-sub{color:#B7B6B2;font-size:16px;line-height:1.7;max-width:420px;margin-top:22px;}
+.contact .section-title .dim{color:var(--grey);} 
+.contact-sub{color:var(--grey-light);font-size:16px;line-height:1.7;max-width:420px;margin-top:22px;}
 .contact-info{margin-top:50px;display:flex;flex-direction:column;gap:26px;}
-.contact-info a{display:flex;align-items:center;gap:16px;font-size:15px;color:#D8D7D3;transition:color .3s ease,gap .3s ease;}
+.contact-info a{display:flex;align-items:center;gap:16px;font-size:15px;color:var(--paper-dim);transition:color .3s ease,gap .3s ease;}
 .contact-info a:hover{color:var(--orange);gap:20px;}
 .contact-info .ic{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;flex:0 0 auto;}
 .contact-info svg{width:16px;height:16px;}
 .contact-social{display:flex;gap:12px;margin-top:44px;}
 
+body[data-theme="dark"] .contact{
+  background: var(--dark-card);
+  color: var(--paper);
+  border: 1px solid rgba(255,255,255,.06);
+}
+body[data-theme="dark"] .contact .section-title .dim,
+body[data-theme="dark"] .contact-sub,
+body[data-theme="dark"] .contact-info a,
+body[data-theme="dark"] .form-field label,
+body[data-theme="dark"] .form-note{
+  color: var(--grey-light);
+}
+body[data-theme="dark"] .contact-info a:hover{color:var(--orange);}
+body[data-theme="dark"] .contact-info .ic,
+body[data-theme="dark"] .contact-social .social-ic{
+  border-color: rgba(255,255,255,.14);
+}
+body[data-theme="dark"] .contact .eyebrow{
+  background: rgba(255,106,61,.18);
+  color: var(--orange);
+}
+
 .form-field{margin-bottom:26px;position:relative;}
 .form-field label{
   position:absolute;left:0;top:16px;font-family:var(--font-mono);font-size:12px;letter-spacing:.06em;
-  text-transform:uppercase;color:#7B7A78;transition:all .3s ease;pointer-events:none;
+  text-transform:uppercase;color:var(--grey);transition:all .3s ease;pointer-events:none;
 }
 .form-field input,.form-field textarea{
   width:100%;background:transparent;border:none;border-bottom:1px solid rgba(255,255,255,.22);
@@ -487,7 +547,40 @@ section{position:relative;}
   top:-12px;font-size:10px;color:var(--orange);
 }
 .form-field input::placeholder,.form-field textarea::placeholder{color:transparent;}
-.form-note{font-family:var(--font-mono);font-size:11px;color:#7B7A78;margin-top:6px;min-height:14px;}
+.form-note{font-family:var(--font-mono);font-size:11px;color:var(--grey);margin-top:6px;min-height:14px;}
+
+/* ---------- dark-mode visual fixes ---------- */
+/* Ensure components using hardcoded light colors adapt for dark theme */
+body[data-theme="dark"] .eyebrow{
+  background: rgba(255,106,61,.12);
+  color: var(--orange);
+}
+body[data-theme="dark"] .editor-body{
+  color: var(--grey-light);
+}
+body[data-theme="dark"] .editor-body .ln{
+  color: var(--line-soft);
+}
+body[data-theme="dark"] .editor-bar i{
+  background: rgba(255,255,255,.06);
+}
+body[data-theme="dark"] .about-badge .txt div:last-child{
+  color: var(--grey-light);
+}
+body[data-theme="dark"] .proj-desc,
+body[data-theme="dark"] .section-sub,
+body[data-theme="dark"] .exp-list li{
+  color: var(--grey-light);
+}
+/* Social icon sizing and color parity with GitHub icon */
+.social-ic{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);color:var(--ink);background:transparent}
+body[data-theme="dark"] .social-ic{color:var(--paper);border-color:rgba(255,255,255,.12);}
+/* Keep the hero availability pulse visible */
+body[data-theme="dark"] .hero-avail .pulse,
+body[data-theme="dark"] .hero-avail .pulse::after{
+  background:#28C76F;border-color:rgba(40,199,111,.18);
+}
+
 .submit-btn{
   margin-top:10px;display:inline-flex;align-items:center;gap:12px;background:var(--orange);color:var(--white);
   padding:17px 34px;border-radius:50px;font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;
