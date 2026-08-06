@@ -1,4 +1,3 @@
-
 document.addEventListener('DOMContentLoaded', () => {
 
   const hasGSAP = typeof gsap !== 'undefined';
@@ -156,31 +155,32 @@ document.addEventListener('DOMContentLoaded', () => {
   const techs = ['Flutter','Dart','Firebase','Hive DB','Python','Java','Bloc','Provider','Git','GitHub','REST APIs','C'];
   const track = document.getElementById('marqueeTrack');
   const build = () => techs.map(t=>`<span><i></i>${t}</span>`).join('');
-  track.innerHTML = build() + build();
+  if(track) track.innerHTML = build() + build();
 
   /* ---------- skills grid content ---------- */
   const skills = [
     {n:'Flutter',w:92,ic:'FL'},{n:'Dart',w:90,ic:'DT'},{n:'Firebase',w:85,ic:'FB'},
     {n:'Hive Database',w:82,ic:'HV'},{n:'Bloc',w:86,ic:'BL'},{n:'Provider',w:84,ic:'PR'},
     {n:'REST APIs',w:88,ic:'API'},{n:'Python',w:78,ic:'PY'},{n:'Java',w:74,ic:'JV'},
-    {n:'C',w:68,ic:'C'},{n:'Git & GitHub',w:86,ic:'GIT'},
-    {n:'Mobile App Dev',w:90,ic:'APP'}
+    {n:'C',w:68,ic:'C'},{n:'Git & GitHub',w:86,ic:'GIT'},{n:'Mobile App Dev',w:90,ic:'APP'}
   ];
   const grid = document.getElementById('skillsGrid');
-  grid.innerHTML = skills.map(s=>`
-    <div class="skill-card reveal">
-      <div class="skill-ic">${s.ic}</div>
-      <div class="skill-name">${s.n}</div>
-      <div class="skill-bar"><i data-w="${s.w}"></i></div>
-      <span class="skill-pct">Proficiency — ${s.w}%</span>
-    </div>`).join('');
-  // re-run reveal + bar observers for injected nodes
-  grid.querySelectorAll('.reveal').forEach(wireReveal);
-  grid.querySelectorAll('.skill-bar i').forEach(wireBar);
-  grid.querySelectorAll('.skill-card').forEach(el=>{
-    el.addEventListener('mouseenter',()=>ring.classList.add('grow'));
-    el.addEventListener('mouseleave',()=>ring.classList.remove('grow'));
-  });
+  if(grid){
+    grid.innerHTML = skills.map(s=>`
+      <div class="skill-card reveal">
+        <div class="skill-ic">${s.ic}</div>
+        <div class="skill-name">${s.n}</div>
+        <div class="skill-bar"><i data-w="${s.w}"></i></div>
+        <span class="skill-pct">Proficiency — ${s.w}%</span>
+      </div>`).join('');
+    // re-run reveal + bar observers for injected nodes
+    grid.querySelectorAll('.reveal').forEach(wireReveal);
+    grid.querySelectorAll('.skill-bar i').forEach(wireBar);
+    grid.querySelectorAll('.skill-card').forEach(el=>{
+      el.addEventListener('mouseenter',()=>ring.classList.add('grow'));
+      el.addEventListener('mouseleave',()=>ring.classList.remove('grow'));
+    });
+  }
 
   /* ---------- hero parallax on mouse ---------- */
   const visual = document.querySelector('.hero-visual');
@@ -195,27 +195,50 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  /* ---------- project filtering ---------- */
+  const filterButtons = document.querySelectorAll('.proj-filter');
+  function applyFilter(tag){
+    document.querySelectorAll('.proj-card').forEach(card=>{
+      const tags = (card.dataset.tags||'').split(',').map(t=>t.trim().toLowerCase());
+      if(tag==='all' || tags.includes(tag)){
+        card.classList.remove('is-hidden');
+      } else {
+        card.classList.add('is-hidden');
+      }
+    });
+  }
+  filterButtons.forEach(btn=>btn.addEventListener('click',()=>{
+    filterButtons.forEach(b=>b.classList.remove('btn-primary'));
+    btn.classList.add('btn-primary');
+    applyFilter(btn.dataset.filter);
+  }));
+
   /* ---------- contact form ---------- */
   const form = document.getElementById('contactForm');
   const note = document.getElementById('formNote');
-  form.addEventListener('submit', e=>{
-    e.preventDefault();
-    const name=document.getElementById('fname').value.trim();
-    const email=document.getElementById('femail').value.trim();
-    const subject=document.getElementById('fsubject').value.trim();
-    const msg=document.getElementById('fmessage').value.trim();
-    const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-    if(!name || !emailOk || !msg){
-      note.style.color = '#FF6B4A';
-      note.textContent = 'Please fill your name, a valid email, and a message.';
-      gsap.fromTo(form,{x:-6},{x:0,duration:.4,ease:'elastic.out(1,.4)'});
-      return;
-    }
-    const mailtoLink = `mailto:mahinkaruppusamy2006@gmail.com?subject=${encodeURIComponent(subject || 'Portfolio enquiry')}&body=${encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${msg}`)}`;
-    window.location.href = mailtoLink;
-    note.style.color = '#9ADE7B';
-    note.textContent = 'Your mail client should open with your message prepared.';
-    form.reset();
-  });
+  if(form){
+    form.addEventListener('submit', e=>{
+      e.preventDefault();
+      const name=document.getElementById('fname').value.trim();
+      const email=document.getElementById('femail').value.trim();
+      const subject=document.getElementById('fsubject').value.trim();
+      const msg=document.getElementById('fmessage').value.trim();
+      const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      note.classList.remove('error','success');
+      if(!name || !emailOk || !msg){
+        note.classList.add('error');
+        note.textContent = 'Please provide your name, a valid email, and a message.';
+        if(hasGSAP){ gsap.fromTo(form,{x:-6},{x:0,duration:.4,ease:'elastic.out(1,.4)'}); }
+        return;
+      }
+      // prepare mailto as fallback; show friendly success UI
+      const mailtoLink = `mailto:mahinkaruppusamy2006@gmail.com?subject=${encodeURIComponent(subject || 'Portfolio enquiry')}&body=${encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${msg}`)}`;
+      // open mail client
+      window.location.href = mailtoLink;
+      note.classList.add('success');
+      note.textContent = 'Success — your mail client should open with the message prepared.';
+      form.reset();
+    });
+  }
 
 });
