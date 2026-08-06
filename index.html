@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#F6F6F2">
+<meta name="robots" content="index,follow">
+<meta name="description" content="K. Mahin — Flutter Developer building scalable, real-time mobile applications. B.Tech AI & Data Science.">
+<link rel="canonical" href="/">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="scroll-progress" id="scrollProgress"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<div id="preloader">
+  <div class="pre-name" id="preName"><span>K. MAHIN</span></div>
+  <div class="pre-bar"><i id="preFill"></i></div>
+  <div class="pre-tag">Flutter Developer — Loading Experience</div>
+</div>
+
+<header class="nav">
+  <a href="#top" class="logo"><i></i>K · MAHIN</a>
+  <div class="nav-right">
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle color theme">
+      <span class="theme-toggle__icon">☀︎</span>
+    </button>
+    <div class="nav-status"><span class="dot"></span> Open to opportunities</div>
+    <button class="menu-btn" id="menuOpen">
+      <span class="bars"><span></span><span></span></span> Menu
+    </button>
+  </div>
+</header>
+
+<nav class="overlay" id="overlay">
+  <button class="overlay-close" id="menuClose" aria-label="Close menu">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><line x1="5" y1="5" x2="19" y2="19"/><line x1="19" y1="5" x2="5" y2="19"/></svg>
+  </button>
+  <div class="overlay-left">
+    <div class="overlay-links">
+      <a href="#top" class="ovlink"><span class="num">01</span>Home</a>
+      <a href="#about" class="ovlink"><span class="num">02</span>About</a>
+      <a href="#skills" class="ovlink"><span class="num">03</span>Skills</a>
+      <a href="#experience" class="ovlink"><span class="num">04</span>Experience</a>
+      <a href="#work" class="ovlink"><span class="num">05</span>Work</a>
+      <a href="#contact" class="ovlink"><span class="num">06</span>Contact</a>
+    </div>
+    <div class="overlay-foot">Perumanallur, Tirupur, Tamil Nadu · © 2026</div>
+  </div>
+  <div class="overlay-right">
+    <div>
+      <div class="overlay-info-label">Get in touch</div>
+      <div class="overlay-info-value">mahinkaruppusamy2006@gmail.com</div>
+      <div class="overlay-info-label">Phone</div>
+      <div class="overlay-info-value">+91 90425 34938</div>
+      <div class="overlay-info-label">Currently</div>
+      <div class="overlay-info-value" style="font-size:16px;color:#B7B6B2;">B.Tech AI &amp; Data Science · Erode Sengunthar Engineering College</div>
+    </div>
+    <div>
+      <div class="overlay-info-label">Elsewhere</div>
+      <div class="overlay-social">
+        <a href="https://github.com/mahin-create" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.75 5.48.75 11.75c0 5.02 3.25 9.27 7.77 10.77.57.1.78-.25.78-.55v-2.15c-3.16.69-3.83-1.36-3.83-1.36-.52-1.3-1.26-1.65-1.26-1.65-1.03-.7.08-.69.08-.69 1.14.08 1.74 1.17 1.74 1.17 1.01 1.73 2.65 1.23 3.3.94.1-.73.4-1.23.72-1.51-2.52-.29-5.17-1.26-5.17-5.6 0-1.24.44-2.25 1.17-3.04-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.9 10.9 0 0 1 5.72 0c2.18-1.47 3.13-1.16 3.13-1.16.63 1.57.24 2.73.12 3.02.73.79 1.17 1.8 1.17 3.04 0 4.35-2.65 5.31-5.18 5.59.41.35.77 1.04.77 2.1v3.11c0 .3.2.66.79.55A11.26 11.26 0 0 0 23.25 11.75C23.25 5.48 18.27.5 12 .5z"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/mahin-flutterdeveloper" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM.5 8.75h8.9V23.5H.5V8.75zM15.4 8.75h-6.02V23.5h6.02v-7.75c0-2.05.39-4.03 2.93-4.03 2.5 0 2.54 2.34 2.54 4.16v7.62h6.02v-8.6c0-5.23-1.12-9.26-7.25-9.26-2.94 0-4.91 1.62-5.72 3.15h-.08V8.75z"/></svg>
+        </a>
+        <a href="mailto:mahinkaruppusamy2006@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7 10-7"/></svg>
+        </a>
+        <a href="tel:+919042534938" aria-label="Phone">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.4 2.1L8.1 9.7a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.4c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.9 2.2z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main id="content">
+
+<section class="hero" id="top">
+  <div class="hero-grid"></div>
+  <div class="wrap hero-inner">
+    <div>
+      <div class="hero-avail reveal"><span class="pulse"></span><span>Available for internships &amp; freelance Flutter work</span></div>
+      <h1>
+        <span class="line"><span>FLUTTER</span></span>
+        <span class="line"><span class="dim">DEVELOPER</span></span>
+        <span class="line"><span>&amp;<span class="accent"> AI/DS</span> STUDENT</span></span>
+      </h1>
+      <p class="hero-copy reveal">Hi, I'm <b>K. Mahin</b> — I design and build cross-platform mobile apps with Flutter, turning real-world problems into scalable, real-time products with clean architecture and thoughtful UX.</p>
+      <div class="hero-cta reveal">
+        <a href="Mahin_Resume.pdf" download class="btn btn-primary">
+          Download Resume
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v13m0 0-4-4m4 4 4-4"/><path d="M4 21h16"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-ghost">
+          Contact Me
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <div class="hero-social reveal">
+        <span class="lbl">Find me on</span>
+        <a class="social-ic" href="https://github.com/mahin-create" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.75 5.48.75 11.75c0 5.02 3.25 9.27 7.77 10.77.57.1.78-.25.78-.55v-2.15c-3.16.69-3.83-1.36-3.83-1.36-.52-1.3-1.26-1.65-1.26-1.65-1.03-.7.08-.69.08-.69 1.14.08 1.74 1.17 1.74 1.17 1.01 1.73 2.65 1.23 3.3.94.1-.73.4-1.23.72-1.51-2.52-.29-5.17-1.26-5.17-5.6 0-1.24.44-2.25 1.17-3.04-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.9 10.9 0 0 1 5.72 0c2.18-1.47 3.13-1.16 3.13-1.16.63 1.57.24 2.73.12 3.02.73.79 1.17 1.8 1.17 3.04 0 4.35-2.65 5.31-5.18 5.59.41.35.77 1.04.77 2.1v3.11c0 .3.2.66.79.55A11.26 11.26 0 0 0 23.25 11.75C23.25 5.48 18.27.5 12 .5z"/></svg>
+        </a>
+        <a class="social-ic" href="https://linkedin.com/in/mahin-flutterdeveloper" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM.5 8.75h8.9V23.5H.5V8.75zM15.4 8.75h-6.02V23.5h6.02v-7.75c0-2.05.39-4.03 2.93-4.03 2.5 0 2.54 2.34 2.54 4.16v7.62h6.02v-8.6c0-5.23-1.12-9.26-7.25-9.26-2.94 0-4.91 1.62-5.72 3.15h-.08V8.75z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal">
+      <div class="orbit"></div>
+      <div class="code-chip">
+        <div><span class="k">class</span> <span class="s">MahinApp</span></div>
+        <div>&nbsp;&nbsp;extends <span class="o">StatelessWidget</span> {'{'}</div>
+        <div>&nbsp;&nbsp;&nbsp;&nbsp;runApp(<span class="s">Portfolio</span>());</div>
+        <div>{'}'}</div>
+      </div>
+      <div class="phone">
+        <div class="phone-screen">
+          <div class="phone-notch"></div>
+          <div class="phone-topbar"><span>9:41</span><span>●●●</span></div>
+          <div class="phone-app">
+            <div class="app-title">Student Diary</div>
+            <div class="app-card"><div class="row"></div><div class="row short"></div><div class="row orange"></div></div>
+            <div class="app-card"><div class="row"></div><div class="row short"></div></div>
+            <div class="app-card"><div class="row"></div><div class="row short"></div><div class="row orange"></div></div>
+          </div>
+          <div class="app-fab">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg>
+          </div>
+        </div>
+      </div>
+      <div class="stat-chip"><div class="n">9+</div><div class="l">Months<br>Experience</div></div>
+    </div>
+  </div>
+
+  <div class="scroll-cue"><div class="track"><i></i></div>SCROLL</div>
+</section>
+
+<div class="wrap">
+<div class="marquee-strip">
+  <div class="marquee-track" id="marqueeTrack">
+    <!-- duplicated by JS -->
+  </div>
+</div>
+</div>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-visual reveal">
+      <div class="editor">
+        <div class="editor-bar"><i></i><i></i><i></i><span>about_mahin.dart</span></div>
+        <div class="editor-body">
+<div><span class="ln">01</span><span class="k">final</span> developer = <span class="s">'K. Mahin'</span>;</div>
+<div><span class="ln">02</span><span class="k">final</span> role = <span class="s">'Flutter Developer'</span>;</div>
+<div><span class="ln">03</span><span class="k">final</span> focus = [</div>
+<div><span class="ln">04</span>&nbsp;&nbsp;<span class="s">'Scalable apps'</span>,</div>
+<div><span class="ln">05</span>&nbsp;&nbsp;<span class="s">'Clean architecture'</span>,</div>
+<div><span class="ln">06</span>&nbsp;&nbsp;<span class="s">'Real-time UX'</span>,</div>
+<div><span class="ln">07</span>];</div>
+<div><span class="ln">08</span><span class="o">// currently studying AI &amp; Data Science</span></div>
+        </div>
+      </div>
+      <div class="about-badge">
+        <div class="grad-ring"><i>AI/DS</i></div>
+        <div class="txt"><div>B.Tech, 2023–27</div><div>Erode Sengunthar Engg. College</div></div>
+      </div>
+    </div>
+    <div>
+      <div class="eyebrow"><i></i>About Me</div>
+      <h2 class="section-title">BUILDING APPS THAT <span class="dim">FEEL EFFORTLESS</span></h2>
+      <div class="about-body" style="margin-top:26px;">
+        <p>I'm an enthusiastic <b>Flutter developer</b> passionate about creating scalable, user-friendly mobile applications. I care about the details that make an app feel fast, intuitive and dependable — from state management to the last pixel of the UI.</p>
+        <p>My strengths lie in <b>problem-solving</b>, building <b>real-time features</b>, and structuring codebases around <b>clean architecture principles</b> so they stay maintainable as they grow. Alongside development, I'm pursuing a B.Tech in <b>Artificial Intelligence &amp; Data Science</b>, which shapes how I think about data-driven, intelligent product experiences.</p>
+      </div>
+      <div class="edu-card">
+        <div>
+          <div class="deg">B.Tech — Artificial Intelligence &amp; Data Science</div>
+          <div class="school">Erode Sengunthar Engineering College, Tamil Nadu</div>
+        </div>
+        <div class="yrs">Sep 2023 – May 2027</div>
+      </div>
+      <div class="stat-row">
+        <div class="stat reveal"><div class="num" data-count="2">0<span class="plus">+</span></div><div class="lbl">Internships</div></div>
+        <div class="stat reveal"><div class="num" data-count="9">0<span class="plus">+</span></div><div class="lbl">Months Experience</div></div>
+        <div class="stat reveal"><div class="num" data-count="2">0</div><div class="lbl">Shipped Projects</div></div>
+        <div class="stat reveal"><div class="num" data-count="13">0<span class="plus">+</span></div><div class="lbl">Tools &amp; Tech</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="skills" id="skills">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow"><i></i>Skills &amp; Tools</div>
+      <h2 class="section-title">THE STACK I <span class="dim">BUILD WITH</span></h2>
+      <p class="section-sub">A toolkit shaped around cross-platform mobile development — from UI to state management to backend integration.</p>
+    </div>
+    <div class="skills-grid" id="skillsGrid">
+      <!-- injected by JS -->
+    </div>
+  </div>
+</section>
+
+<section class="experience" id="experience">
+  <div class="wrap exp-inner">
+    <div class="section-head reveal">
+      <div class="eyebrow"><i></i>Experience</div>
+      <h2 class="section-title">WHERE I'VE <span class="dim">SHIPPED CODE</span></h2>
+    </div>
+    <div class="timeline">
+      <div class="exp-item reveal">
+        <div class="exp-dur">Mar – Jun<br>2025<br><span style="color:var(--orange);">3 Months</span></div>
+        <div class="exp-dot"></div>
+        <div class="exp-content">
+          <div class="exp-role">Software Engineer Intern</div>
+          <div class="exp-co">AboveCloud9.AI Products and Services Pvt Ltd <a href="#contact">View Certificate ↗</a></div>
+          <ul class="exp-list">
+            <li>Developed scalable cross-platform mobile apps using Flutter &amp; Dart</li>
+            <li>Implemented Bloc state management for efficient UI/data flow</li>
+            <li>Integrated REST APIs, Firebase services &amp; local storage</li>
+            <li>Optimized performance through debugging &amp; feature enhancements</li>
+            <li>Collaborated in Agile teams using Git version control</li>
+          </ul>
+        </div>
+      </div>
+      <div class="exp-item reveal">
+        <div class="exp-dur">Sep 2024 – Mar<br>2025<br><span style="color:var(--orange);">6 Months</span></div>
+        <div class="exp-dot"></div>
+        <div class="exp-content">
+          <div class="exp-role">App Developer Intern</div>
+          <div class="exp-co">Altruisty Innovation Pvt Ltd <a href="#contact">View Certificate ↗</a></div>
+          <ul class="exp-list">
+            <li>Developed cross-platform mobile apps using Flutter &amp; Dart</li>
+            <li>Integrated Firebase Authentication, Firestore &amp; Cloud Storage</li>
+            <li>Implemented Provider state management for responsive UI</li>
+            <li>Improved performance and enhanced user experience</li>
+            <li>Collaborated in Agile teams, managed code via Git/GitHub</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="portfolio" id="work">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow"><i></i>Selected Work</div>
+      <h2 class="section-title">PROJECTS <span class="dim">WORTH A LOOK</span></h2>
+      <p class="section-sub">Two apps that show how I approach state management, data persistence and clean UI.</p>
+    </div>
+    <div class="proj-list">
+
+      <div class="proj-card reveal">
+        <div class="mockup">
+          <div class="mockup-bg-text">01</div>
+          <div class="mini-phone"><div class="mini-screen">
+            <div class="mtitle">File Download</div>
+            <div class="mini-card"><div class="mini-row"></div><div class="mini-row o"></div></div>
+            <div class="mini-card"><div class="mini-row"></div><div class="mini-row b"></div></div>
+            <div class="mini-card"><div class="mini-row"></div><div class="mini-row o"></div></div>
+          </div></div>
+        </div>
+        <div>
+          <span class="proj-index">Project — 01</span>
+          <div class="proj-name">File Download App</div>
+          <p class="proj-desc">A Flutter application demonstrating Bloc architecture with public API integration — fetching document data, handling clean UI state, and managing the full download workflow through Bloc events and states so files save locally for easy access.</p>
+          <div class="proj-tags"><span>Flutter</span><span>Bloc</span><span>REST API</span><span>Local Storage</span></div>
+          <div class="proj-links">
+            <a href="https://github.com/mahin-create" target="_blank" rel="noopener" class="solid">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.75 5.48.75 11.75c0 5.02 3.25 9.27 7.77 10.77.57.1.78-.25.78-.55v-2.15c-3.16.69-3.83-1.36-3.83-1.36-.52-1.3-1.26-1.65-1.26-1.65-1.03-.7.08-.69.08-.69 1.14.08 1.74 1.17 1.74 1.17 1.01 1.73 2.65 1.23 3.3.94.1-.73.4-1.23.72-1.51-2.52-.29-5.17-1.26-5.17-5.6 0-1.24.44-2.25 1.17-3.04-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.9 10.9 0 0 1 5.72 0c2.18-1.47 3.13-1.16 3.13-1.16.63 1.57.24 2.73.12 3.02.73.79 1.17 1.8 1.17 3.04 0 4.35-2.65 5.31-5.18 5.59.41.35.77 1.04.77 2.1v3.11c0 .3.2.66.79.55A11.26 11.26 0 0 0 23.25 11.75C23.25 5.48 18.27.5 12 .5z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-card reveal">
+        <div>
+          <span class="proj-index">Project — 02</span>
+          <div class="proj-name">Student Diary</div>
+          <p class="proj-desc">A student management app to add, view, edit and delete records efficiently — built on Hive database for offline-first local persistence, Provider for smooth UI updates, plus a direct-call feature to reach students or parents instantly.</p>
+          <div class="proj-tags"><span>Flutter</span><span>Hive DB</span><span>Provider</span><span>CRUD</span><span>Offline-first</span></div>
+          <div class="proj-links">
+            <a href="https://github.com/mahin-create" target="_blank" rel="noopener" class="solid">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.75 5.48.75 11.75c0 5.02 3.25 9.27 7.77 10.77.57.1.78-.25.78-.55v-2.15c-3.16.69-3.83-1.36-3.83-1.36-.52-1.3-1.26-1.65-1.26-1.65-1.03-.7.08-.69.08-.69 1.14.08 1.74 1.17 1.74 1.17 1.01 1.73 2.65 1.23 3.3.94.1-.73.4-1.23.72-1.51-2.52-.29-5.17-1.26-5.17-5.6 0-1.24.44-2.25 1.17-3.04-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.9 10.9 0 0 1 5.72 0c2.18-1.47 3.13-1.16 3.13-1.16.63 1.57.24 2.73.12 3.02.73.79 1.17 1.8 1.17 3.04 0 4.35-2.65 5.31-5.18 5.59.41.35.77 1.04.77 2.1v3.11c0 .3.2.66.79.55A11.26 11.26 0 0 0 23.25 11.75C23.25 5.48 18.27.5 12 .5z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+        <div class="mockup">
+          <div class="mockup-bg-text">02</div>
+          <div class="mini-phone"><div class="mini-screen">
+            <div class="mtitle">Student Diary</div>
+            <div class="mini-card"><div class="mini-row"></div><div class="mini-row b"></div></div>
+            <div class="mini-card"><div class="mini-row"></div><div class="mini-row o"></div></div>
+            <div class="mini-card"><div class="mini-row"></div><div class="mini-row b"></div></div>
+          </div></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="certs" id="certs">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow"><i></i>Certifications</div>
+      <h2 class="section-title">PROOF OF <span class="dim">THE WORK</span></h2>
+    </div>
+    <div class="cert-grid">
+      <div class="cert-card reveal">
+        <div class="cert-top">
+          <div class="cert-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+          <div class="cert-tag">Internship</div>
+        </div>
+        <div class="cert-title">Software Engineering Internship</div>
+        <div class="cert-org">AboveCloud9.AI Products and Services Pvt Ltd</div>
+        <div class="cert-dur">3 Months · Flutter, Bloc, REST APIs, Firebase</div>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-top">
+          <div class="cert-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+          <div class="cert-tag">Internship</div>
+        </div>
+        <div class="cert-title">App Development Internship</div>
+        <div class="cert-org">Altruisty Innovation Pvt Ltd</div>
+        <div class="cert-dur">6 Months · Flutter, Firebase, Provider</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <div class="eyebrow" style="background:rgba(255,68,25,.15);color:#FF9270;"><i></i>Contact</div>
+      <h2 class="section-title">LET'S BUILD <span class="dim">SOMETHING</span></h2>
+      <p class="contact-sub">Have an app idea, an internship opening, or a Flutter problem to solve? I'd love to hear about it.</p>
+      <div class="contact-info">
+        <a href="mailto:mahinkaruppusamy2006@gmail.com">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7 10-7"/></svg></span>
+          mahinkaruppusamy2006@gmail.com
+        </a>
+        <a href="tel:+919042534938">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.4 2.1L8.1 9.7a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.4c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.9 2.2z"/></svg></span>
+          +91 90425 34938
+        </a>
+        <a href="#contact">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 10c0 6-9 12-9 12S3 16 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          Perumanallur, Tirupur, Tamil Nadu
+        </a>
+      </div>
+      <div class="contact-social">
+        <a class="social-ic" style="border-color:rgba(255,255,255,.2);" href="https://github.com/mahin-create" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.75 5.48.75 11.75c0 5.02 3.25 9.27 7.77 10.77.57.1.78-.25.78-.55v-2.15c-3.16.69-3.83-1.36-3.83-1.36-.52-1.3-1.26-1.65-1.26-1.65-1.03-.7.08-.69.08-.69 1.14.08 1.74 1.17 1.74 1.17 1.01 1.73 2.65 1.23 3.3.94.1-.73.4-1.23.72-1.51-2.52-.29-5.17-1.26-5.17-5.6 0-1.24.44-2.25 1.17-3.04-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.9 10.9 0 0 1 5.72 0c2.18-1.47 3.13-1.16 3.13-1.16.63 1.57.24 2.73.12 3.02.73.79 1.17 1.8 1.17 3.04 0 4.35-2.65 5.31-5.18 5.59.41.35.77 1.04.77 2.1v3.11c0 .3.2.66.79.55A11.26 11.26 0 0 0 23.25 11.75C23.25 5.48 18.27.5 12 .5z"/></svg>
+        </a>
+        <a class="social-ic" style="border-color:rgba(255,255,255,.2);" href="https://linkedin.com/in/mahin-flutterdeveloper" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM.5 8.75h8.9V23.5H.5V8.75zM15.4 8.75h-6.02V23.5h6.02v-7.75c0-2.05.39-4.03 2.93-4.03 2.5 0 2.54 2.34 2.54 4.16v7.62h6.02v-8.6c0-5.23-1.12-9.26-7.25-9.26-2.94 0-4.91 1.62-5.72 3.15h-.08V8.75z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <form id="contactForm" novalidate>
+      <div class="form-field">
+        <input type="text" id="fname" placeholder=" " required>
+        <label for="fname">Your Name</label>
+      </div>
+      <div class="form-field">
+        <input type="email" id="femail" placeholder=" " required>
+        <label for="femail">Email Address</label>
+      </div>
+      <div class="form-field">
+        <input type="text" id="fsubject" placeholder=" " required>
+        <label for="fsubject">Subject</label>
+      </div>
+      <div class="form-field">
+        <textarea id="fmessage" rows="3" placeholder=" " required></textarea>
+        <label for="fmessage">Message</label>
+      </div>
+      <div class="form-note" id="formNote" role="status" aria-live="polite"></div>
+      <button type="submit" class="submit-btn">
+        Send Message
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot-inner">
+    <div class="fl">© 2026 K. Mahin. All rights reserved.</div>
+    <div class="foot-social">
+      <a class="social-ic" href="https://github.com/mahin-create" target="_blank" rel="noopener" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.75 5.48.75 11.75c0 5.02 3.25 9.27 7.77 10.77.57.1.78-.25.78-.55v-2.15c-3.16.69-3.83-1.36-3.83-1.36-.52-1.3-1.26-1.65-1.26-1.65-1.03-.7.08-.69.08-.69 1.14.08 1.74 1.17 1.74 1.17 1.01 1.73 2.65 1.23 3.3.94.1-.73.4-1.23.72-1.51-2.52-.29-5.17-1.26-5.17-5.6 0-1.24.44-2.25 1.17-3.04-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.9 10.9 0 0 1 5.72 0c2.18-1.47 3.13-1.16 3.13-1.16.63 1.57.24 2.73.12 3.02.73.79 1.17 1.8 1.17 3.04 0 4.35-2.65 5.31-5.18 5.59.41.35.77 1.04.77 2.1v3.11c0 .3.2.66.79.55A11.26 11.26 0 0 0 23.25 11.75C23.25 5.48 18.27.5 12 .5z"/></svg>
+      </a>
+      <a class="social-ic" href="https://linkedin.com/in/mahin-flutterdeveloper" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM.5 8.75h8.9V23.5H.5V8.75zM15.4 8.75h-6.02V23.5h6.02v-7.75c0-2.05.39-4.03 2.93-4.03 2.5 0 2.54 2.34 2.54 4.16v7.62h6.02v-8.6c0-5.23-1.12-9.26-7.25-9.26-2.94 0-4.91 1.62-5.72 3.15h-.08V8.75z"/></svg>
+      </a>
+    </div>
+    <a href="#top" class="back-top" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+    </a>
+  </div>
+</footer>
+
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script defer src="script.js"></script>
+</body>
+</html>
